@@ -1,4 +1,10 @@
 ---------------------------------------------------------------------------------------------------
+Version: 1.0.1
+Date: 2026-12-25
+  Bugfixes:
+    - Fixed an invalid GUI style that caused an error when opening the speed panel in single-player and multiplayer.
+
+---------------------------------------------------------------------------------------------------
 Version: 1.0.0
 Date: 2026-12-25
   Features:

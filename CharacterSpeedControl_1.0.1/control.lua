@@ -81,7 +81,7 @@ local function toggle(p)
   header.drag_target = frame
   local title = header.add{type="label", caption={"csc.title"}, style="frame_title"}
   title.ignored_by_interaction = true
-  local drag = header.add{type="empty-widget", style="draggable_scsc_header"}
+  local drag = header.add{type="empty-widget", style="draggable_space_header"}
   drag.style.horizontally_stretchable = true
   drag.style.height = 24
   drag.drag_target = frame
