@@ -24,7 +24,7 @@ By default, each notch moves the slider by **5 percentage points**. In your pers
 
 The slider controls the share of your available speed bonus. If your equipment and research let you move at twice the normal speed, setting the slider halfway gives you **1.5×**. At the left end you walk at normal speed. At the right end you get the full bonus. The setting adapts when your equipment changes.
 
-**Speed bonus on concrete** applies separately. At normal walking speed, regular concrete gives you **1.4×** with the box checked and **1×** with it unchecked. Refined, hazard and painted concrete are supported too. The speed readout shows the multiplier before terrain effects.
+**Speed bonus on concrete** applies separately. At normal walking speed, refined concrete gives you **1.5×** with the box checked and **1×** with it unchecked. Regular, hazard and painted concrete are supported too. The speed readout shows the multiplier before terrain effects.
 
 ## Compatibility
 
