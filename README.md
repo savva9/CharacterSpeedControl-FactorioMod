@@ -2,7 +2,7 @@
 
 <img src="CharacterSpeedControl_1.0.1/thumbnail.png" alt="Character Speed Control" width="112" align="right">
 
-[Download v1.0.1](https://github.com/savva9/CharacterSpeedControl-FactorioMod/releases/download/v1.0.1/CharacterSpeedControl_1.0.1.zip) · [Changelog](CharacterSpeedControl_1.0.1/changelog.txt) · [MIT license](LICENSE)
+[Download v1.0.1](https://github.com/savva9/CharacterSpeedControl-FactorioMod/releases/download/v1.0.1/CharacterSpeedControl_1.0.1.zip) · [Changelog](CHANGELOG.md) · [MIT license](LICENSE)
 
 Place **CharacterSpeedControl_1.0.1.zip** in your Factorio mods folder without unpacking it. On Windows, use `%APPDATA%\Factorio\mods`. Restart Factorio and look for **Character Speed Control** in the Mods menu.
 

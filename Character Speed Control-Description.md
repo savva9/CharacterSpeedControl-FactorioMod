@@ -31,3 +31,5 @@ The slider controls the share of your available speed bonus. If your equipment a
 Requires Factorio 2.1. Space Age is optional. **Character Speed Control supports speed bonuses from other mods, including [RPG System](https://mods.factorio.com/mod/RPGsystem).** The slider takes the Running Speed bonus into account alongside equipment and research. Mods that continuously overwrite the character speed modifier may conflict.
 
 Available in English, Russian, Ukrainian, German, French, Spanish, Brazilian Portuguese, Polish, Japanese and Simplified Chinese.
+
+[Changelog](https://github.com/savva9/CharacterSpeedControl-FactorioMod/blob/main/CHANGELOG.md)
