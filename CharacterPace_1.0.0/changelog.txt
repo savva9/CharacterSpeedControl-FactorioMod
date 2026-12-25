@@ -1,0 +1,10 @@
+---------------------------------------------------------------------------------------------------
+Version: 1.0.0
+Date: 2026-12-25
+  Features:
+    - Adjust your share of the available speed bonus using a shortcut bar slider.
+    - Toggle the speed bonus from concrete separately.
+    - Remember the panel position and speed settings for each player in the save.
+    - Scroll over the shortcut to adjust speed. Each player can set the step from 0 to 100% (default 5%, 0 disables scrolling).
+  Locale:
+    - English, Russian, Ukrainian, German, French, Spanish, Brazilian Portuguese, Polish, Japanese and Simplified Chinese.

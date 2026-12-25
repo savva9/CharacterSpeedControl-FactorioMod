@@ -1,0 +1,11 @@
+{
+  "name": "CharacterPace",
+  "version": "1.0.0",
+  "title": "Character Speed Control",
+  "author": "savva",
+  "factorio_version": "2.1",
+  "dependencies": [
+    "base >= 2.1.0"
+  ],
+  "description": "Hover over the speedometer and scroll to adjust your speed, or use the slider. Supports speed bonuses from other mods, including RPG System. Toggle the concrete bonus separately."
+}
