@@ -1,4 +1,4 @@
-local key = "character-pace"
+local key = "character-speed-control"
 local events = defines.events
 
 local function release(s)
@@ -40,7 +40,7 @@ local function update(p, s)
   end
   if s.label and s.label.valid and (s.max ~= maximum or s.speed ~= selected) then
     s.max, s.speed = maximum, selected
-    s.label.caption = {"pace.value", string.format("%.2f", selected), string.format("%.2f", maximum)}
+    s.label.caption = {"csc.value", string.format("%.2f", selected), string.format("%.2f", maximum)}
   end
 end
 
@@ -79,24 +79,24 @@ local function toggle(p)
   frame.style.width = 312
   local header = frame.add{type="flow"}
   header.drag_target = frame
-  local title = header.add{type="label", caption={"pace.title"}, style="frame_title"}
+  local title = header.add{type="label", caption={"csc.title"}, style="frame_title"}
   title.ignored_by_interaction = true
-  local drag = header.add{type="empty-widget", style="draggable_space_header"}
+  local drag = header.add{type="empty-widget", style="draggable_scsc_header"}
   drag.style.horizontally_stretchable = true
   drag.style.height = 24
   drag.drag_target = frame
-  header.add{type="sprite-button", name="pace_close", sprite="utility/close", style="frame_action_button"}
+  header.add{type="sprite-button", name="csc_close", sprite="utility/close", style="frame_action_button"}
   local row = frame.add{type="flow"}
-  local left = row.add{type="label", caption={"pace.walk"}}
+  local left = row.add{type="label", caption={"csc.walk"}}
   left.style.horizontally_stretchable = true
   s.label = row.add{type="label"}
-  row.add{type="label", caption={"pace.max"}}
-  local slider = frame.add{type="slider", name="pace_speed", minimum_value=0,
+  row.add{type="label", caption={"csc.max"}}
+  local slider = frame.add{type="slider", name="csc_speed", minimum_value=0,
     maximum_value=100, value=s.percent, value_step=1, discrete_slider=true,
-    tooltip={"pace.percent", s.percent}}
+    tooltip={"csc.percent", s.percent}}
   slider.style.horizontally_stretchable = true
-  frame.add{type="checkbox", name="pace_concrete", state=s.concrete,
-    caption={"pace.concrete"}, tooltip={"pace.hint"}}
+  frame.add{type="checkbox", name="csc_concrete", state=s.concrete,
+    caption={"csc.concrete"}, tooltip={"csc.hint"}}
   position(p, frame)
   p.set_shortcut_toggled(key, true)
   update(p, s)
@@ -110,11 +110,11 @@ local function interact(e)
   local el = e.element
   if not el or not el.valid or el.get_mod() ~= script.mod_name then return end
   local p, s = game.get_player(e.player_index), storage[e.player_index]
-  if el.name == "pace_close" then return toggle(p) end
-  if el.name == "pace_speed" then
+  if el.name == "csc_close" then return toggle(p) end
+  if el.name == "csc_speed" then
     s.percent = el.slider_value
-    el.tooltip = {"pace.percent", s.percent}
-  elseif el.name == "pace_concrete" then
+    el.tooltip = {"csc.percent", s.percent}
+  elseif el.name == "csc_concrete" then
     s.concrete = el.state
   else return end
   update(p, s)
@@ -139,23 +139,23 @@ local function wheel(e)
   local proto = e.selected_prototype
   if not e.in_gui or not proto or proto.base_type ~= "shortcut" or proto.name ~= key then return end
   local p = game.get_player(e.player_index)
-  local step = settings.get_player_settings(p)["character-pace-wheel-step"].value
+  local step = settings.get_player_settings(p)["character-speed-control-wheel-step"].value
   if step == 0 then return end
   local s = state(p)
   if s.controller == p.controller_type and s.zoom then
     p.zoom = s.zoom
     s.restore_zoom = true
   end
-  local delta = e.input_name == "pace-wheel-up" and step or -step
+  local delta = e.input_name == "character-speed-control-wheel-up" and step or -step
   s.percent = math.max(0, math.min(100, s.percent + delta))
   local frame = p.gui.screen[key]
   if frame then
-    frame.pace_speed.slider_value = s.percent
-    frame.pace_speed.tooltip = {"pace.percent", s.percent}
+    frame.csc_speed.slider_value = s.percent
+    frame.csc_speed.tooltip = {"csc.percent", s.percent}
   end
   update(p, s)
 end
-script.on_event({"pace-wheel-up", "pace-wheel-down"}, wheel)
+script.on_event({"character-speed-control-wheel-up", "character-speed-control-wheel-down"}, wheel)
 
 script.on_event(events.on_tick, function()
   for _, p in pairs(game.connected_players) do

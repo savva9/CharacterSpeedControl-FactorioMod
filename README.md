@@ -1,10 +1,10 @@
 # Character Speed Control
 
-<img src="CharacterPace_1.0.0/thumbnail.png" alt="Character Speed Control" width="112" align="right">
+<img src="CharacterSpeedControl_1.0.0/thumbnail.png" alt="Character Speed Control" width="112" align="right">
 
-[Download v1.0.0](https://github.com/savva9/CharacterSpeedControl-FactorioMod/releases/download/v1.0.0/CharacterPace_1.0.0.zip) · [Changelog](CharacterPace_1.0.0/changelog.txt) · [MIT license](LICENSE)
+[Download v1.0.0](https://github.com/savva9/CharacterSpeedControl-FactorioMod/releases/download/v1.0.0/CharacterSpeedControl_1.0.0.zip) · [Changelog](CharacterSpeedControl_1.0.0/changelog.txt) · [MIT license](LICENSE)
 
-Place **CharacterPace_1.0.0.zip** in your Factorio mods folder without unpacking it. On Windows, use `%APPDATA%\Factorio\mods`. Restart Factorio and look for **Character Speed Control** in the Mods menu.
+Place **CharacterSpeedControl_1.0.0.zip** in your Factorio mods folder without unpacking it. On Windows, use `%APPDATA%\Factorio\mods`. Restart Factorio and look for **Character Speed Control** in the Mods menu.
 
 **Keep your exoskeletons equipped and slow down for precise building.**
 
