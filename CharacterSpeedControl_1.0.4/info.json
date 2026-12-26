@@ -1,8 +1,8 @@
 {
   "name": "CharacterSpeedControl",
-  "version": "1.0.1",
+  "version": "1.0.4",
   "title": "Character Speed Control",
-  "author": "savva",
+  "author": "savva_109",
   "factorio_version": "2.1",
   "dependencies": [
     "base >= 2.1.0"

@@ -1,5 +1,11 @@
 # Character Speed Control changelog
 
+## [1.0.4](https://github.com/savva9/CharacterSpeedControl-FactorioMod/releases/tag/v1.0.4) · 2026-12-26
+
+### Changed
+
+- Updated the mod author to savva_109; gameplay is unchanged from the published 1.0.1 release.
+
 ## [1.0.1](https://github.com/savva9/CharacterSpeedControl-FactorioMod/releases/tag/v1.0.1) · 2026-12-25
 
 ### Fixed
